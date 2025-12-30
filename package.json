@@ -1,0 +1,24 @@
+{
+  "name": "bot-fusion",
+  "version": "1.0.1",
+  "description": "Sistema Judicial Iberia RolePlay",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "register": "node register-commands.js",
+    "database": "node initDB.js",
+    "w": "node web/server.js"
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.6.1",
+    "ejs": "^3.1.10",
+    "express-session": "^1.18.2",
+    "express.js": "^1.0.0",
+    "mongodb": "^6.20.0",
+    "mongoose": "^8.18.1",
+    "passport": "^0.7.0",
+    "passport-discord": "^0.1.4"
+  }
+}
